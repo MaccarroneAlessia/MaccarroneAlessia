@@ -8,7 +8,7 @@
 ### 🚀 Developer | 🛠️ Creator | 🎓 Student
 *Welcome to my GitHub profile! Here I share my projects and my learning journey at university.*
 
-![Portfolio](https://img.shields.io/badge/Portfolio-Loading..._⏳-yellow) • [Linkedin](https://linkedin.com/in/MaccarroneAlessia) • [Instagram](https://www.instagram.com/alemcc1/) • [Google Developers](https://developers.google.com/profile/u/MaccarroneAlessia)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_site-4f46e5)](https://maccarronealessia.github.io) • [Linkedin](https://www.linkedin.com/in/alessia-maccarrone/) • [Instagram](https://www.instagram.com/alemcc1/) • [Google Developers](https://developers.google.com/profile/u/MaccarroneAlessia)
 
 ---
 </div>
@@ -35,6 +35,25 @@
 
 | 📂 Project | 📝 Description | 🛠️ Tech Stack | 🔗 Link |
 |:---|:---|:---|:---:|
+| **Domain Adaptation for Action Recognition** | Team project: multi-source domain adaptation on video, from HMDB-51 and UCF-101 to a Kinetics subset, with a data leakage found and fixed in the evaluation | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) | [Repo](https://github.com/MaccarroneAlessia/DomainAdaptation-Track9-DataLost) |
+| **NeuroVision: Dementia from MRI** | Team project: deep learning classification of brain MRI images related to Alzheimer's disease, with a Streamlit app | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) | [Repo](https://github.com/Massyiwnl/neurovisiondl-unict-dlcmm-Maccarrone-Brancaforte-Cassia) |
+| **Alzheimer's from Clinical Data** | Team project: comparison of machine learning models on tabular clinical and MRI-derived data, with a Streamlit demo | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) | Private repo |
+| **CVRP Memetic Optimizer** | Memetic algorithm based on Artificial Immune Systems for the Capacitated Vehicle Routing Problem | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) | [Repo](https://github.com/MaccarroneAlessia/Capacitated-Vehicle-Routing-Problem) · [Demo](https://capacitated-vehicle-routing-problem-jgnez4bsdkxthgvrgfs9mk.streamlit.app/) |
+| **Ant Colony for Weighted Vertex Cover** | Max-Min Ant System for the Minimum Weight Vertex Cover Problem, checked against an exact ILP solver | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) | [Repo](https://github.com/MaccarroneAlessia/MWVC-Optimization-HEMOL) |
+| **Cloud-Native Microservices** | Spring Boot microservices for traffic analysis, with Kubernetes (K3s) and Infrastructure as Code on AWS | ![Spring](https://img.shields.io/badge/Spring-6DB33F?logo=spring&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E) | [Repo](https://github.com/MaccarroneAlessia/ServerApiMaps-Microservices) |
+| **Bed & Breakfast Database** | Database design from requirements analysis to the SQL schema, with a Laravel test interface | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) | [Repo](https://github.com/MaccarroneAlessia/database-project) |
+| **Android Car Sharing App** | App to post and look for car rides in a university setting | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white) | Not published |
+
+## 🎨 Personal Projects
+
+*Side projects I work on in my free time, as a hobby.*
+
+| 📂 Project | 📝 Description | 🔗 Link |
+|:---|:---|:---:|
+| **ChessSaiFare** | A website to learn chess with an AI teacher. Prototype, also an experiment in vibe coding; further work lives in a private repository | [Public repo](https://github.com/MaccarroneAlessia/ChessSaiFare) |
+| **Nuvielu** | A website for children | Coming soon |
+
+🌐 Details, reports and presentations on my **[portfolio website](https://maccarronealessia.github.io)**.
 
 <!--
 | **[Project Name]** | Data analysis on ... | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) | [Repo](LINK_REPO) |
